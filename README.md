@@ -1,1 +1,1 @@
-"# Sign-Language-Translator" 
+A real-time hand sign recognition system that uses a webcam to detect hand gestures and predicts the corresponding sign using a trained machine learning model.
